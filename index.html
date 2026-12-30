@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЛР 14. Плавающий горизонт</title><link rel="stylesheet" href="style.css">
+<article>
+<header><h1><small>ЛР 14</small>Плавающий горизонт</h1>
+<select id="part"><option value="all">Вся область по X от −π до π</option><option value="detail" selected>Фрагмент по X от −π до π/8</option></select></header>
+<section>
+<canvas id="view" width="1460" height="910"></canvas>
+<aside style="gap:8px">
+<div id="count"></div><div id="step"></div>
+<div id="az"></div><div id="el"></div><div id="zoom"></div>
+<label class="check"><input type="checkbox" id="planes">Секущие плоскости</label>
+<label class="check"><input type="checkbox" checked id="horizons">Оба горизонта</label>
+<label class="check"><input type="checkbox" checked id="hide">Удалять скрытые линии</label>
+</aside>
+</section>
+<footer><span><i style="background:#06776b"></i>Верхний горизонт</span>
+<span><i style="background:#de6222"></i>Нижний горизонт</span>
+<span id="pos"></span><b id="stats"></b></footer></article>
+<div class="hint"><button id="restart">Сначала</button> <button id="next">Следующее сечение</button>
+<button id="finish">Все сечения</button> <button class="save" id="obj">Сохранить OBJ</button></div>
+<p class="hint">Функция 9б. Исходная сетка содержит 129 точек по X на отрезке [−π, π]. Поворот и выделение участка меняют только вид. В OBJ записывается вся сетка для выбранного числа сечений. Шаг сетки на плоскости XZ равен π/4.</p>
+<script src="geometry.js"></script><script src="view.js"></script><script src="horizon.js"></script>
+</html>
